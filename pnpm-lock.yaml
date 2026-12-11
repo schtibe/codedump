@@ -18,8 +18,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource/urbanist':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       markdown-it-attrs:
         specifier: ^5.0.1
         version: 5.0.1(markdown-it@14.3.3)
@@ -106,8 +106,8 @@ packages:
   '@fontsource/playfair-display@5.3.1':
     resolution: {integrity: sha512-PiMKXAJBm2zIICOFnOMVF/RR4i3ebwyrS/YSMq6w1qLEkQchKAJjHuDG73ikB0VPQ5yZk/h2K6tUxX+oFrubiQ==}
 
-  '@fontsource/urbanist@5.3.0':
-    resolution: {integrity: sha512-588s006ey+ygDqZtnJ1qehGNzIfNDl49ibAKifeYmU3juExX39LfMuCSkvT4nMktbvc07hg/8zc3qABh8zoxeA==}
+  '@fontsource/urbanist@5.3.1':
+    resolution: {integrity: sha512-ioaS2BfGzkM2x+La4ndn0PFRNEZ661bYyA+ekAeg1Nz+4AF87mRImxSKHljqsAle8dIhAqMA0G1z+ABGUEB56g==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -1143,7 +1143,7 @@ snapshots:
 
   '@fontsource/playfair-display@5.3.1': {}
 
-  '@fontsource/urbanist@5.3.0': {}
+  '@fontsource/urbanist@5.3.1': {}
 
   '@img/colour@1.1.0': {}
 
