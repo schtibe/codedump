@@ -15,8 +15,8 @@ importers:
         specifier: ^7.1.1
         version: 7.1.1
       '@fontsource/playfair-display':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource/urbanist':
         specifier: ^5.3.1
         version: 5.3.1
@@ -103,8 +103,8 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@fontsource/playfair-display@5.3.1':
-    resolution: {integrity: sha512-PiMKXAJBm2zIICOFnOMVF/RR4i3ebwyrS/YSMq6w1qLEkQchKAJjHuDG73ikB0VPQ5yZk/h2K6tUxX+oFrubiQ==}
+  '@fontsource/playfair-display@6.0.1':
+    resolution: {integrity: sha512-b9NukeclWtjI3IFRP2PzdzPEcoDRDZ89rGXztc+Pk9CzZ1xiHt0O3rrs2kYUolBdo6Bk5xPMt0inNowTOUeXIQ==}
 
   '@fontsource/urbanist@5.3.1':
     resolution: {integrity: sha512-ioaS2BfGzkM2x+La4ndn0PFRNEZ661bYyA+ekAeg1Nz+4AF87mRImxSKHljqsAle8dIhAqMA0G1z+ABGUEB56g==}
@@ -1141,7 +1141,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@fontsource/playfair-display@5.3.1': {}
+  '@fontsource/playfair-display@6.0.1': {}
 
   '@fontsource/urbanist@5.3.1': {}
 
